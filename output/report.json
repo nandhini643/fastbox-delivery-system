@@ -1,0 +1,14 @@
+{
+    "A1": {
+        "total_distance": 78.28,
+        "packages_delivered": 2
+    },
+    "A2": {
+        "total_distance": 72.24000000000001,
+        "packages_delivered": 2
+    },
+    "A3": {
+        "total_distance": 14.14,
+        "packages_delivered": 1
+    }
+}
